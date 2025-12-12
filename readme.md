@@ -1,0 +1,1 @@
+"Aku bisa mempelajari SO" 
